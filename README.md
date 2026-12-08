@@ -4,14 +4,12 @@ Docs Typer is a Chrome side panel extension that types a finished draft into Goo
 
 ## Install
 
-[Download the installation ZIP](https://github.com/gimsehyun1220-lgtm/docs-typer/releases/download/v0.1.8/docs-typer-0.1.8.zip) · [v0.1.8 pre-release notes](https://github.com/gimsehyun1220-lgtm/docs-typer/releases/tag/v0.1.8)
+Requires Chrome 118 or later. [v0.1.8 pre-release notes](https://github.com/gimsehyun1220-lgtm/docs-typer/releases/tag/v0.1.8)
 
-Requires Chrome 118 or later.
-
-1. Download and extract `docs-typer-0.1.8.zip`.
-2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select the folder containing `manifest.json`.
-4. Select **Docs Typer** from Chrome's Extensions menu to open the side panel.
+1. Download [`docs-typer-0.1.8.zip`](https://github.com/gimsehyun1220-lgtm/docs-typer/releases/download/v0.1.8/docs-typer-0.1.8.zip) and unzip it into a folder named `docs-typer-0.1.8`.
+2. In Chrome, open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the extracted **docs-typer-0.1.8 folder**. The folder should contain `manifest.json`, `panel.html`, and an `icons` folder.
+4. Open **Docs Typer** from Chrome's Extensions menu.
 
 ## Use
 
